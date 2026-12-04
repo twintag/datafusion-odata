@@ -48,4 +48,4 @@ axum-extra = { version = "0.12", default-features = false, features = [
 
 
 [patch.crates-io]
-# datafusion = { git = 'https://github.com/apache/arrow-datafusion.git', tag = '42.0.0-rc1' }
+datafusion = { version = "56", git = "https://github.com/twintag/datafusion", branch = "twintag-df56" }
